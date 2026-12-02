@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- Source of assets/card-droidsuit.png. Render with:
+     chrome --headless --screenshot=assets/card-droidsuit.png --window-size=2172,724 --hide-scrollbars tools/card-droidsuit.html -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:J;font-weight:800;src:url(fonts/jakarta-800.woff2)}
+@font-face{font-family:J;font-weight:700;src:url(fonts/jakarta-700.woff2)}
+html,body{margin:0;width:2172px;height:724px;overflow:hidden}
+body{background:radial-gradient(900px 600px at 1720px 360px,#0d3a3a 0%,#0a1416 45%,#080b0e 75%);font-family:J,sans-serif;position:relative}
+h1{position:absolute;left:70px;top:186px;margin:0;color:#fff;font-size:212px;font-weight:800;letter-spacing:-6px;line-height:1}
+p{position:absolute;left:76px;top:418px;margin:0;color:#7ff0dc;font-size:84px;font-weight:700;letter-spacing:-1px;line-height:1}
+svg{position:absolute;left:1380px;top:0}
+</style></head><body>
+<h1>DroidSuit</h1>
+<p>Android &amp; iPhone sur Windows</p>
+<svg width="792" height="724" viewBox="0 0 792 724">
+  <defs>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8fff2"/><stop offset=".55" stop-color="#3ee0c4"/><stop offset="1" stop-color="#14a8b8"/></linearGradient>
+    <linearGradient id="sat" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#163b3b"/><stop offset="1" stop-color="#0d2526"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".55"/></filter>
+  </defs>
+  <circle cx="300" cy="362" r="290" fill="none" stroke="#7ff0dc" stroke-opacity=".45" stroke-width="5" stroke-dasharray="0 22" stroke-linecap="round"/>
+  <g fill="none" stroke="#9ff5e6" stroke-opacity=".8" stroke-width="5">
+    <path d="M330 220 C 345 150, 420 140, 500 140"/>
+    <path d="M445 362 H 560"/>
+    <path d="M300 505 C 315 575, 400 588, 470 588"/>
+  </g>
+  <g fill="#c6fff4"><circle cx="500" cy="140" r="13"/><circle cx="330" cy="222" r="13"/><circle cx="445" cy="362" r="13"/><circle cx="560" cy="362" r="13"/><circle cx="300" cy="503" r="13"/><circle cx="470" cy="588" r="13"/></g>
+  <rect x="160" y="222" width="285" height="282" rx="72" fill="#3ee0c4" opacity=".55" filter="url(#glow)"/>
+  <g filter="url(#shadow)">
+    <rect x="160" y="222" width="285" height="282" rx="72" fill="url(#core)"/>
+    <rect x="160" y="222" width="285" height="282" rx="72" fill="none" stroke="#e8fffb" stroke-opacity=".7" stroke-width="4"/>
+    <!-- phone glyph -->
+    <rect x="232" y="268" width="104" height="190" rx="22" fill="#0b2a2d"/>
+    <rect x="248" y="294" width="72" height="126" rx="8" fill="#3ee0c4" opacity=".35"/>
+    <circle cx="284" cy="438" r="7" fill="#3ee0c4" opacity=".6"/>
+    <!-- shield -->
+    <path d="M352 318c18 13 32 17 50 20v38c0 34-24 56-50 66-26-10-50-32-50-66v-38c18-3 32-7 50-20z" fill="#0b2a2d" stroke="url(#core)" stroke-width="6"/>
+    <path d="m332 377 14 14 26-32" fill="none" stroke="#7ff0dc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g filter="url(#shadow)" fill="url(#sat)" stroke="#2c6b68" stroke-width="3">
+    <rect x="514" y="56" width="170" height="170" rx="40"/>
+    <rect x="574" y="277" width="170" height="170" rx="40"/>
+    <rect x="484" y="503" width="170" height="170" rx="40"/>
+  </g>
+  <g fill="none" stroke="#a8f7e8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- backup: tray + arrow down -->
+    <path d="M599 98v56m-24-22 24 24 24-24"/><path d="M563 166v18h72v-18"/>
+    <!-- files: folder -->
+    <path d="M617 324h28l12 14h40v62h-80z"/>
+    <!-- sync: two arrows -->
+    <path d="M532 570a40 40 0 0 1 70-14m4-12v18h-18"/><path d="M606 606a40 40 0 0 1-70 14m-4 12v-18h18"/>
+  </g>
+</svg>
+</body></html>

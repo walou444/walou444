@@ -15,16 +15,20 @@ The banner is a standalone SVG at [`assets/banner.svg`](assets/banner.svg), so i
 
 ## Visual system
 
-- Keep the midnight, electric-blue, violet and cyan palette consistent across the banner and project cards.
+- Keep the near-black, cream and electric-blue (`#3155E7`) palette from the Kloups Studio cards; each project card may add its own accent.
 - Keep section headings concise and pair them with a single meaningful emoji; do not restore the slash-prefixed heading style.
-- Project cards live in `assets/project-*.svg`; keep each card at the shared `760 × 240` viewBox and preserve its meaningful `title`/`desc` metadata.
+- Project cards in the README are `assets/card-*.png` at 2172 × 724 (3:1), shown two per row.
 - Link each card through Markdown in `README.md`, with descriptive alt text and the verified destination URL.
 - SVG animations must remain decorative, lightweight and readable when motion is reduced or unavailable. Do not add embedded JavaScript, external font dependencies or CSS files.
 
-## Analytics
+## Generated assets
 
-The README uses public, third-party image endpoints for optional GitHub statistics, activity and streak views. The overview card uses GitHub Stats Extended; these services do not receive repository secrets and may be unavailable. Never replace the linked profile with fabricated values. Keep `username=walou444` and preserve the fallback note when editing these URLs.
+Everything the README shows (except the Kloups Studio banner) lives in `assets/` and is built by scripts in `tools/`, with no third-party image service:
 
-Do not add a language card unless it returns meaningful data for this account. An empty analytics card is less useful than a smaller, deliberate statistics section.
+- `python tools/build_assets.py` rebuilds `hero.svg`, the `btn-*.svg` buttons and `stack.svg`. Shared colours and helpers are in `tools/da.py`.
+- `tools/card-droidsuit.html` is the source of `card-droidsuit.png`; the render command is at the top of the file.
+- `tools/activity.py` builds `activity.svg` from the real GitHub contribution calendar. The `Refresh activity panel` workflow runs it every day and commits only when the panel changes. If the API call fails, the previous panel is kept: never edit its numbers by hand.
 
-Before publishing visual changes, validate SVGs as XML, check that every `assets/` reference exists, and inspect the README in both GitHub light and dark themes. No workflow or generated contribution asset is required for the current animated banner.
+The SVGs embed a subset of Plus Jakarta Sans (`tools/fonts/`, SIL Open Font License) so they render the same for every visitor. Technology icons in `tools/icons/` come from skillicons (MIT).
+
+Before publishing visual changes, validate SVGs as XML, check that every `assets/` reference exists, and inspect the README in both GitHub light and dark themes.
